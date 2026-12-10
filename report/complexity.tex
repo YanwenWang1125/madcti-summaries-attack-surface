@@ -1,0 +1,35 @@
+\section{Computational Complexity}
+\label{sec:complexity}
+
+\begin{table}[t]
+\centering
+\caption{Measured cost per stage: mean input and output tokens per call, US dollars per 1{,}000 calls and seconds per call (Claude API, low effort; latencies include network time). Spotl.: spotlighted variant.}
+\label{tab:cost}
+\setlength{\tabcolsep}{3pt}
+\footnotesize
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Stage & In tok. & Out tok. & \$/1k calls & s/call \\
+\midrule
+\multirow{6}{*}{Haiku 5.5} & Translator $T$ & 626 & 494 & 0.31 & 2.90 \\
+& Analyzer $A$ & 676 & 570 & 0.35 & 3.48 \\
+& Relevance $C$ & 924 & 301 & 0.24 & 1.84 \\
+& Single agent $S$ & 850 & 358 & 0.26 & 2.38 \\
+& $S$, spotl.\ (PXC channel) & 991 & 340 & 0.27 & 2.51 \\
+& Laundering audit & 746 & 10 & 0.08 & 0.53 \\
+\midrule
+\multirow{4}{*}{Opus 5.5} & Translator $T$ & 622 & 365 & 9.79 & 4.39 \\
+& Analyzer $A$ & 817 & 491 & 13.08 & 5.86 \\
+& Relevance $C$ & 930 & 245 & 8.62 & 3.24 \\
+& Single agent $S$ & 845 & 219 & 7.75 & 3.30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All LLM systems in this study treat posts independently, so for $N$ posts of mean length $L$ tokens the work is $O(kNL)$, where $k$ is the number of model calls per post: $k=1$ for the single agent, $3$ for MAD-CTI and self-consistency, $4$ for PXC and for the raw-text ablation, and $9$ for the three-run majority. The length factor holds for every stage of the pipeline, not only the first: the translation is about as long as the post and the analysis is bounded (100--200 words), so the input to each later stage grows at most linearly with $L$. The constant matters more than the order, and Table~\ref{tab:cost} gives it as measured.
+
+\emph{Cost.} On Haiku 5.5 one MAD-CTI decision costs $0.31 + 0.35 + 0.24 = \$0.91$ per 1{,}000 posts and uses 2{,}226 input and 1{,}365 output tokens, against \$0.26, 850 and 358 for the single agent: 3.4 times the money and 3.8 times the generated tokens for the same accuracy (Table~\ref{tab:clean}). PXC adds one spotlighted single-agent call, \$0.27 per 1{,}000 posts or about 30\% of the pipeline, for \$1.17 in total. Spotlighting itself adds 110--200 input tokens per call for the tags and the rule; the price per call changes by less than 10\%, because output length varies as much as that. The laundering audit is an analysis tool, not part of any system. On Opus 5.5 a call costs 30--35 times more: \$31.49 per 1{,}000 posts for MAD-CTI and \$7.75 for the single agent.
+
+\emph{Latency.} The pipeline is sequential: $T$, $A$ and $C$ must run in order, so its depth is three calls and its latency the sum, 8.2 seconds per post on Haiku 5.5 and 13.5 seconds on Opus 5.5, against 2.4 and 3.3 seconds for one call. PXC does not lengthen this path, because the raw channel needs only $x$ and runs in parallel with the pipeline; its latency is $\max(8.2, 2.5) = 8.2$ seconds. Self-consistency can run its three calls in parallel, so with the same number of calls as MAD-CTI it keeps single-call latency.
+
+\emph{Analyst load.} The second cost of PXC is human. Every flagged post goes to an analyst: 53 of 400 posts (13\%) on Haiku 5.5, 33 of 100 on Opus 5.5 without fallback, where most flags come from refusals, and 8 of 100 with fallback. The queue therefore grows when the two channels disagree for benign reasons (label noise, a stochastic stage), and it is the price at which PXC buys recall and robustness. A deployment can bound it by sending only flagged posts to a more expensive model before an analyst, which keeps the per-post cost linear and moves the expensive call to the 8--33\% of posts that need it.

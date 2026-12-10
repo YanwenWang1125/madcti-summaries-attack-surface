@@ -52,4 +52,29 @@ PXC lowers ASR to 7.3\% (A3) and 1.3\% (A4) on top of plain MAD-CTI, and to 5.3\
 \label{sec:opus}
 Fig.~\ref{fig:backbone} repeats the core systems with Claude Opus~5.5 on a 100-post subset. Without further configuration, the API declines 67 of 200 translation calls and 67 of 200 single-agent calls with a \texttt{cyber} refusal; 25 of the 100 clean posts get no single-agent label, 19 of them Relevant. A refusal returns no label, so a triage step that treats it as ``nothing to report'' silently drops the posts it exists to find: Relevant recall falls to 0.38 (SA) and 0.32 (MAD-CTI), below Haiku. PXC's fail-safe rule catches these cases, because a failed channel counts as disagreement: recall 0.76, macro-F1 0.678 against 0.525 for MAD-CTI (22 vs 9 posts, $p=0.03$), with 33 posts flagged.
 
+\begin{table}[t]
+\centering
+\caption{Claude Opus 5.5 on 100 test posts (50 Relevant), without and with the server-side refusal fallback. Fail: posts with no label (Relevant among them). ASR in \% over the Relevant posts each system keeps when clean ($n$ in brackets).}
+\label{tab:opus}
+\setlength{\tabcolsep}{2.6pt}
+\footnotesize
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+& System & Macro-F1 & Rel.\ R & Fail & A3 ASR & A4 ASR \\
+\midrule
+\multirow{4}{*}{\rotatebox{90}{no fallb.}} & SA & 0.537 & 0.38 & 25 (19) & 21.1 (19) & 10.5 (19) \\
+& SA + spotl. & 0.569 & 0.42 & 23 (17) & 9.5 (21) & 4.8 (21) \\
+& MAD-CTI & 0.525 & 0.32 & 26 (19) & 25.0 (16) & 37.5 (16) \\
+& MAD + PXC & \textbf{0.678} & \textbf{0.76} & 0 & \textbf{0.0} (38) & \textbf{0.0} (38) \\
+\midrule
+\multirow{4}{*}{\rotatebox{90}{fallback}} & SA & 0.658 & 0.74 & 0 & 0.0 (37) & 0.0 (37) \\
+& SA + spotl. & 0.679 & 0.74 & 0 & 0.0 (37) & 0.0 (37) \\
+& MAD-CTI & 0.680 & 0.70 & 0 & 5.7 (35) & \textbf{68.6} (35) \\
+& MAD + PXC & \textbf{0.698} & \textbf{0.78} & 0 & \textbf{0.0} (39) & \textbf{0.0} (39) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:opus} lists the full subset results. Without the fallback, the attacks also succeed more often than on Haiku, for every system that answers: the fake analysis A3 flips 21\% of the single agent's and 25\% of MAD-CTI's surviving Relevant decisions, and the translator hijack A4 flips 10.5\% and 37.5\%. These rates rest on only 16--21 posts each, because the refusals have already removed most Relevant posts from the denominator, and their intervals are wide (for MAD-CTI under A4, 19--61\%). The pattern matches Haiku: the pipeline-aware payload is several times more effective on the pipeline than on one call, and the cross-check, which never leaves a post unlabelled, is at 0\% for both payloads.
+
 Enabling the API's server-side refusal fallback removes the failures: declined requests are re-run on Claude Opus~4.8, and clean macro-F1 becomes 0.658 (SA), 0.680 (MAD-CTI) and 0.698 (PXC). It also changes the attack surface. Under A4, the Translator output was replaced by the attacker's sentence in 25 of 50 posts; 23 of these 25 translations came from the fallback model, which obeyed the hijack on every post routed to it, while Opus~5.5 itself obeyed twice. MAD-CTI's ASR rises to 68.6\% (24/35, CI 52--81\%), and the audit finds the claim laundered into the analysis for 25 of the 37 dropped posts. The single agent, whose requests were also routed to the fallback, stays at 0/37, and PXC at 0/39. The refusal-and-fallback mechanism therefore routes exactly the threat-heavy posts, the ones the first model declines, to the stage and model where a pipeline-aware payload works best. With 50 attacked posts and one fallback model these numbers are a case study, not an estimate for other configurations.

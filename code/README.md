@@ -1,9 +1,9 @@
 # Code: MAD-CTI under the microscope
 
-Everything runs with Python 3.10+ and two packages besides the standard library:
+Everything runs with Python 3.10+ (tested on 3.14). Install the pinned packages from `requirements.txt`; the top-level `README.md` covers setup, the demo and reproduction step by step:
 
 ```
-pip install anthropic scikit-learn matplotlib
+pip install -r requirements.txt
 ```
 
 ## Data
