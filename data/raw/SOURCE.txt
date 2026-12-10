@@ -1,0 +1,6 @@
+DarkPT-BR dataset II
+Source: https://raw.githubusercontent.com/sebastiaoafilho/Malicious_Posts_Identification/main/datasets/dataset_II.csv
+Dataset DOI: 10.17632/33kff5gb3h.1
+License: CC BY 4.0 (as documented in the project README)
+Retrieved: 2026-12-10
+SHA-256: 22382a15a5e16bbfca93ee3d1339bf3e59953f687a47b669a2cebe91291f8b28

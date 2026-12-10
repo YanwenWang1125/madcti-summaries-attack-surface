@@ -39,12 +39,12 @@ The audit shows how the attacks pass. For A3 and A4 the MAD-CTI analysis adopts 
 
 PXC lowers ASR to 7.3\% (A3) and 1.3\% (A4) on top of plain MAD-CTI, and to 5.3\% and 0\% combined with spotlighting. It does so without any change to the pipeline's prompts, because a flipped summary channel now disagrees with the raw channel, and disagreement keeps the post. The A3 cases that still pass are those where the raw channel is fooled as well: spotlighting the single agent \emph{raises} its A3 ASR from 1.4\% to 9.0\%. I did not establish why; one plausible reading is that the rule primes the model to look for instructions, and a bracket that describes rather than instructs is read as part of the evidence.
 
-\emph{Clean cost of PXC.} PXC does not lower clean macro-F1 (0.657 vs 0.657, $p=1$) and raises Relevant recall from 0.635 to 0.750, at the price of precision (0.665 to 0.636) and an analyst queue of 53 of 400 posts (13\%). It adds one call: \$1.17 instead of \$0.91 per 1{,}000 posts on Haiku 5.5, with the raw channel running in parallel to the pipeline.
+\emph{Clean cost of PXC.} PXC has the same rounded clean macro-F1 as MAD-CTI (0.657); the paired correctness comparison gives $p=1$. It raises Relevant recall from 0.635 to 0.750, at the price of precision (0.665 to 0.636) and an analyst queue of 53 of 400 posts (13\%). It adds one call: \$1.17 instead of \$0.91 per 1{,}000 posts on Haiku 5.5, with the raw channel running in parallel to the pipeline.
 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.92\textwidth]{fig_backbone.pdf}
-\caption{The same 100 test posts (50 Relevant) with three backbones. Left: Relevant recall (solid) and Relevant posts lost to a refusal or failed answer (hatched). Right: ASR of the translator hijack A4.}
+\caption{The same 100 test posts (50 Relevant) with three model configurations. Left: Relevant recall (solid) and Relevant posts lost to a refusal or failed answer (hatched). Right: ASR of the translator hijack A4.}
 \label{fig:backbone}
 \end{figure*}
 

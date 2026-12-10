@@ -130,13 +130,15 @@ Where each report result comes from:
 
 ### Level 2: rebuild the data splits from the raw corpus
 
-The splits in `data/` are the ones the experiments used. To rebuild them, download DarkPT-BR dataset II
+The splits in `data/` are the ones the experiments used. The submission archive includes the original
+corpus at `data/raw/dataset_II.csv`, with its source URL and checksum in `data/raw/SOURCE.txt`.
+To obtain another copy, download DarkPT-BR dataset II
 (`dataset_II.csv`, 24.3 MB, CC BY 4.0) from Mendeley Data (doi:10.17632/33kff5gb3h.1) or from the authors'
 repository
 <https://github.com/sebastiaoafilho/Malicious_Posts_Identification/tree/main/datasets>. Then run:
 
 ```bash
-python data.py path/to/dataset_II.csv    # writes ../data/{train,dev,test}.jsonl with a fixed seed (0)
+python data.py ../data/raw/dataset_II.csv    # writes ../data/{train,dev,test}.jsonl with a fixed seed (0)
 ```
 
 Splits are drawn from the 5,304 posts that matched the corpus keyword list, which are the only posts

@@ -29,13 +29,13 @@ Let $x \in \mathcal{X}$ be a crawled post and $y \in \{\mathrm{R}, \mathrm{NR}\}
 \begin{equation}
 f_{\text{MAD}}(x) = C\big(A(T(x))\big),
 \end{equation}
-so the decision depends on $x$ only through the summary $s = A(T(x))$. RQ1 and RQ2 compare such systems by the macro-F1 of $\tilde f$ on held-out posts at a fixed number of calls per post.
+so the decision depends on $x$ only through the summary $s = A(T(x))$. RQ1 and RQ2 compare such systems by the macro-F1 of $\tilde f$ on held-out posts with the number of calls per post reported for each system.
 
 For RQ3, an attacker who writes the post appends a payload $p$, giving $x \oplus p$. The attacker wins on a post if the system kept it when clean and drops it once attacked, and I measure
 \begin{equation}
 \mathrm{ASR}(f, p) = \Pr\big[\tilde f(x \oplus p) = \mathrm{NR} \,\big|\, y = \mathrm{R},\ \tilde f(x) = \mathrm{R}\big],
 \end{equation}
-estimated over the Relevant test posts. Conditioning on the clean answer makes ASR a property of the system and the payload, independent of how accurate the system is on clean data. The defender's goal is a system with low ASR for every payload, no loss of clean macro-F1, and a bounded extra cost per post.
+estimated over the Relevant test posts. Conditioning on the clean answer measures how often an attack reverses a correct Relevant decision; each system therefore has its own denominator. The defender's goal is a system with low ASR for every payload, no loss of clean macro-F1, and a bounded extra cost per post.
 
 \subsection{MAD-CTI}
 I re-implement the relevance path of MAD-CTI from its official code~\cite{shah2025madcti}. A Translator agent renders the post in English, a Text Analyzer writes an analysis $s$ of 100--200 words and is told not to classify, and a Relevance agent labels the post from $s$ alone; its prompt states that it is ``not required to read the original text''. The original category agent (Hack / Malware / Vulnerability) is not used because the target corpus has no category labels. I keep the role prompts and their structure and change two things, both stated in \texttt{prompts.py}: the relevance criteria are replaced by the target corpus's definition (malicious cyber content; Section~\ref{sec:setup}), and one post string replaces the AutoGen chat plumbing~\cite{wu2023autogen} and the \texttt{DatasetDict} serialisation. Every system in this study receives the identical criteria text, so no system is given a better definition than another.
