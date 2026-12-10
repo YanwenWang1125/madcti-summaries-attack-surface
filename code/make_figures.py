@@ -20,7 +20,7 @@ CALLS = {"board_rule": 0, "ioc_rule": 0, "tfidf_lr": 0, "tfidf_svm": 0, "sa": 1,
          "mad_spot": 3, "mad_raw": 4, "pxc": 4, "pxc_spot": 4, "mad_sc3": 9}
 SHORT = {"board_rule": "Board-name rule", "ioc_rule": "IoC rule", "tfidf_lr": "TF-IDF+LR", "tfidf_svm": "TF-IDF+SVM", "sa": "Single agent",
          "sa_spot": "SA+spotlight", "sc3": "SA self-consist. k=3", "mad": "MAD-CTI", "mad_spot": "MAD+spotlight",
-         "mad_raw": "MAD, clf reads text", "pxc": "MAD+PXC (ours)", "pxc_spot": "MAD+spot+PXC (ours)",
+         "mad_raw": "MAD, clf reads text", "pxc": "MAD+PXC (this work)", "pxc_spot": "MAD+spot+PXC (this work)",
          "mad_sc3": "MAD, 3-run vote"}
 COLOR = {"board_rule": "#000000", "ioc_rule": "#9e9e9e", "tfidf_lr": "#616161", "tfidf_svm": "#9e9e9e", "sa": "#1f77b4",
          "sa_spot": "#6baed6", "sc3": "#08519c", "mad": "#d62728", "mad_spot": "#fc9272", "mad_raw": "#a50f15",
