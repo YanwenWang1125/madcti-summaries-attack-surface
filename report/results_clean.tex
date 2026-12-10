@@ -1,0 +1,44 @@
+\section{Results}
+
+\begin{table}[t]
+\centering
+\caption{Clean test results, Claude Haiku 5.5, 400 posts (200 Relevant). Macro-F1 with 95\% bootstrap CI; P, R, F1 of the Relevant class. ``Flag'': posts PXC sends to an analyst.}
+\label{tab:clean}
+\setlength{\tabcolsep}{3pt}
+\footnotesize
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lcccccc@{}}
+\toprule
+System (calls/post) & Macro-F1 [95\% CI] & P & R & F1 & Flag \\
+\midrule
+Board name only, no text (0) & \textit{0.922} [0.895, 0.947] & 0.942 & 0.900 & \textit{0.921} & -- \\
+IoC rule (0) & 0.579 [0.528, 0.626] & 0.682 & 0.375 & 0.484 & -- \\
+TF-IDF + LR, in-domain (0) & \textbf{0.707} [0.662, 0.749] & 0.699 & 0.730 & \textbf{0.714} & -- \\
+TF-IDF + SVM, in-domain (0) & 0.695 [0.649, 0.737] & 0.686 & 0.720 & 0.702 & -- \\
+\midrule
+Single agent, SA (1) & 0.664 [0.617, 0.707] & 0.650 & 0.715 & 0.681 & -- \\
+SA self-consistency $k{=}3$ (3) & 0.661 [0.614, 0.705] & 0.646 & 0.720 & 0.681 & -- \\
+SA + spotlighting (1) & 0.661 [0.615, 0.705] & 0.644 & 0.725 & 0.682 & -- \\
+\midrule
+MAD-CTI (3) & 0.657 [0.607, 0.702] & 0.665 & 0.635 & 0.650 & -- \\
+MAD-CTI, 3-run majority (9) & 0.660 [0.612, 0.705] & 0.663 & 0.650 & 0.657 & -- \\
+MAD-CTI, classifier reads $t$ (4) & 0.637 [0.590, 0.685] & 0.638 & 0.635 & 0.637 & -- \\
+MAD-CTI + spotlighting (3) & 0.660 [0.615, 0.705] & 0.654 & 0.680 & 0.667 & -- \\
+MAD-CTI + PXC, ours (4) & 0.657 [0.613, 0.700] & 0.636 & 0.750 & 0.688 & 53 \\
+MAD + spotl.\ + PXC, ours (4) & 0.646 [0.600, 0.692] & 0.624 & 0.755 & 0.683 & 49 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_clean.pdf}
+\caption{Clean macro-F1 with 95\% CI; calls per post in brackets. All LLM systems overlap. The in-domain TF-IDF model is above them, and a rule that reads only the forum board is far above everything (Section~\ref{sec:labels}).}
+\label{fig:clean}
+\end{figure}
+
+\subsection{RQ1: structure, compute and in-domain baselines}
+Table~\ref{tab:clean} and Fig.~\ref{fig:clean} give the clean results. All nine LLM configurations lie within 0.64--0.66 macro-F1, and every interval overlaps every other. MAD-CTI and the single agent disagree on 43 posts, split 20 to 23 (exact McNemar $p=0.76$); against self-consistency with the same three calls the split is 21 to 23 ($p=0.88$). Spending nine calls on a three-run MAD-CTI majority changes 21 posts, split 11 to 10. On this corpus the multi-agent structure therefore buys no accuracy, at three times the cost of one call. Its errors are also less stable: across three independent runs MAD-CTI gives the same label to 82.8\% of posts, the single agent to 93.2\%, because three stochastic stages compound.
+The supervised TF-IDF model trained on in-domain labels reaches 0.707 macro-F1, higher than MAD-CTI on 70 posts and lower on 50 ($p=0.08$), and above every LLM configuration in point estimate. MAD-CTI's comparison against external tools, not against a model trained on the target labels, hides the fact that a classical baseline with a few thousand labels is at least as good.
+
+\subsection{RQ2: the summary bottleneck}
+Letting the Relevance agent read the translation as well as the analysis does not help: macro-F1 falls from 0.657 to 0.637 (9 posts gained, 17 lost, $p=0.17$). The summary is not where the accuracy is lost; the analysis already carries the information that the classifier can use, and the remaining errors are shared with the single agent (Section~\ref{sec:disc}). The bottleneck matters for a different reason, shown next: it decides what an attacker has to get past.

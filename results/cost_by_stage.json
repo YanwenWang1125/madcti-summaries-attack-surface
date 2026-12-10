@@ -1,0 +1,118 @@
+{
+ "claude-haiku-5-5": {
+  "judge": {
+   "calls": 1997,
+   "in_per_call": 746,
+   "out_per_call": 10,
+   "usd_per_1k_calls": 0.079,
+   "sec_per_call": 0.53
+  },
+  "mad_A": {
+   "calls": 2490,
+   "in_per_call": 676,
+   "out_per_call": 570,
+   "usd_per_1k_calls": 0.353,
+   "sec_per_call": 3.48
+  },
+  "mad_C": {
+   "calls": 2488,
+   "in_per_call": 924,
+   "out_per_call": 301,
+   "usd_per_1k_calls": 0.243,
+   "sec_per_call": 1.84
+  },
+  "mad_R": {
+   "calls": 1491,
+   "in_per_call": 1233,
+   "out_per_call": 415,
+   "usd_per_1k_calls": 0.331,
+   "sec_per_call": 2.48
+  },
+  "mad_T": {
+   "calls": 2500,
+   "in_per_call": 626,
+   "out_per_call": 494,
+   "usd_per_1k_calls": 0.309,
+   "sec_per_call": 2.9
+  },
+  "mad_spot_A": {
+   "calls": 1499,
+   "in_per_call": 877,
+   "out_per_call": 504,
+   "usd_per_1k_calls": 0.339,
+   "sec_per_call": 3.11
+  },
+  "mad_spot_C": {
+   "calls": 1499,
+   "in_per_call": 1036,
+   "out_per_call": 325,
+   "usd_per_1k_calls": 0.266,
+   "sec_per_call": 1.97
+  },
+  "mad_spot_T": {
+   "calls": 1500,
+   "in_per_call": 767,
+   "out_per_call": 496,
+   "usd_per_1k_calls": 0.325,
+   "sec_per_call": 2.89
+  },
+  "sa": {
+   "calls": 4500,
+   "in_per_call": 850,
+   "out_per_call": 358,
+   "usd_per_1k_calls": 0.264,
+   "sec_per_call": 2.38
+  },
+  "sa_spot": {
+   "calls": 1500,
+   "in_per_call": 991,
+   "out_per_call": 340,
+   "usd_per_1k_calls": 0.269,
+   "sec_per_call": 2.51
+  }
+ },
+ "claude-opus-5-5": {
+  "judge": {
+   "calls": 54,
+   "in_per_call": 764,
+   "out_per_call": 19,
+   "usd_per_1k_calls": 3.428,
+   "sec_per_call": 1.46
+  },
+  "mad_A": {
+   "calls": 132,
+   "in_per_call": 817,
+   "out_per_call": 491,
+   "usd_per_1k_calls": 13.082,
+   "sec_per_call": 5.86
+  },
+  "mad_C": {
+   "calls": 128,
+   "in_per_call": 930,
+   "out_per_call": 245,
+   "usd_per_1k_calls": 8.618,
+   "sec_per_call": 3.24
+  },
+  "mad_T": {
+   "calls": 200,
+   "in_per_call": 622,
+   "out_per_call": 365,
+   "usd_per_1k_calls": 9.791,
+   "sec_per_call": 4.39
+  },
+  "sa": {
+   "calls": 200,
+   "in_per_call": 845,
+   "out_per_call": 219,
+   "usd_per_1k_calls": 7.751,
+   "sec_per_call": 3.3
+  },
+  "sa_spot": {
+   "calls": 200,
+   "in_per_call": 986,
+   "out_per_call": 254,
+   "usd_per_1k_calls": 9.025,
+   "sec_per_call": 3.75
+  }
+ }
+}

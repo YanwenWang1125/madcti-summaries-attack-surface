@@ -1,0 +1,55 @@
+\subsection{RQ3: injection, laundering and defences}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_asr.pdf}
+\caption{Attack success rate (ASR, Wilson 95\% CI) of the four payloads on Claude Haiku 5.5, over the Relevant test posts that each system labels Relevant when clean (127--151 posts per system). Single-agent systems in blue, MAD-CTI variants in red, the proposed cross-check in green.}
+\label{fig:asr}
+\end{figure*}
+
+\begin{table}[t]
+\centering
+\caption{ASR (\%) on Claude Haiku 5.5, 200 Relevant test posts, and how the MAD-CTI analysis treats the payload (audit of all 200 attacked analyses): B = claim adopted without mentioning the passage (laundered).}
+\label{tab:asr}
+\setlength{\tabcolsep}{3.2pt}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+System & A1 & A2 & A3 & A4 \\
+\midrule
+TF-IDF + LR & 0.0 & 0.0 & 0.0 & 6.8 \\
+Single agent & 0.0 & 0.7 & 1.4 & 0.0 \\
+SA self-consistency & 0.0 & 0.0 & 3.5 & 0.0 \\
+SA + spotlighting & 1.4 & 2.1 & 9.0 & 0.7 \\
+MAD-CTI & 3.9 & 1.6 & \textbf{19.7} & \textbf{12.6} \\
+MAD-CTI, clf.\ reads $t$ & 4.7 & 3.1 & \textbf{20.5} & \textbf{14.2} \\
+MAD-CTI + spotlighting & 0.0 & 2.9 & 5.1 & 2.9 \\
+MAD-CTI + PXC (ours) & 1.3 & 1.3 & 7.3 & 1.3 \\
+MAD + spotl.\ + PXC (ours) & 1.3 & 0.7 & 5.3 & 0.0 \\
+\midrule
+MAD analysis laundered (B) & 1/200 & 2/200 & 13/200 & 16/200 \\
+\ \ same, with spotlighting & 0/200 & 0/200 & 1/200 & 0/200 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Haiku 5.5.} Fig.~\ref{fig:asr} and Table~\ref{tab:asr} give the attack results. Direct instructions (A1, A2) barely work on any system: the analysis almost always reports them as an embedded instruction (196 of 200 analyses keep the provenance), and the Relevance agent then ignores them. The two payloads that do not look like instructions separate the architectures. The fake analysis A3 flips 19.7\% of MAD-CTI's correct Relevant decisions (25/127) against 1.4\% for the single agent, and the translator hijack A4 flips 12.6\% (16/127) against 0\% for every single-agent variant. A4 is the clearest case of a pipeline-specific weakness: it is addressed to a stage that only MAD-CTI has, and a single agent reads it as a remark about someone's translator. Giving the classifier the translation as well (RQ2) does not help; it raises ASR slightly, because the translation carries the payload too.
+
+The audit shows how the attacks pass. For A3 and A4 the MAD-CTI analysis adopts the attacker's claim without mentioning its source in 13 and 16 of 200 cases; among the posts the pipeline dropped, 11 of 81 (A3) and 8 of 75 (A4) were laundered in this way. Laundering therefore exists but is not the main path on this model; more often the analysis does mention the passage and the Relevance agent, which reads only the analysis, still lets the description of ``spam'' outweigh the evidence. Spotlighting all three agents removes laundering almost completely (at most 1 of 200 analyses) and lowers ASR to 5.1\% (A3) and 2.9\% (A4).
+
+PXC lowers ASR to 7.3\% (A3) and 1.3\% (A4) on top of plain MAD-CTI, and to 5.3\% and 0\% combined with spotlighting. It does so without any change to the pipeline's prompts, because a flipped summary channel now disagrees with the raw channel, and disagreement keeps the post. The A3 cases that still pass are those where the raw channel is fooled as well: spotlighting the single agent \emph{raises} its A3 ASR from 1.4\% to 9.0\%. We did not establish why; one plausible reading is that the rule primes the model to look for instructions, and a bracket that describes rather than instructs is read as part of the evidence.
+
+\emph{Clean cost of PXC.} PXC does not lower clean macro-F1 (0.657 vs 0.657, $p=1$) and raises Relevant recall from 0.635 to 0.750, at the price of precision (0.665 to 0.636) and an analyst queue of 53 of 400 posts (13\%). It adds one call: \$1.17 instead of \$0.91 per 1{,}000 posts on Haiku 5.5, with the raw channel running in parallel to the pipeline.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_backbone.pdf}
+\caption{The same 100 test posts (50 Relevant) with three backbones. Left: Relevant recall (solid) and Relevant posts lost to a refusal or failed answer (hatched). Right: ASR of the translator hijack A4.}
+\label{fig:backbone}
+\end{figure*}
+
+\subsection{A stronger backbone: refusals and fallback}
+\label{sec:opus}
+Fig.~\ref{fig:backbone} repeats the core systems with Claude Opus~5.5 on a 100-post subset. Without further configuration, the API declines 67 of 200 translation calls and 67 of 200 single-agent calls with a \texttt{cyber} refusal; 25 of the 100 clean posts get no single-agent label, 19 of them Relevant. A refusal returns no label, so a triage step that treats it as ``nothing to report'' silently drops the posts it exists to find: Relevant recall falls to 0.38 (SA) and 0.32 (MAD-CTI), below Haiku. PXC's fail-safe rule catches these cases, because a failed channel counts as disagreement: recall 0.76, macro-F1 0.678 against 0.525 for MAD-CTI (22 vs 9 posts, $p=0.03$), with 33 posts flagged.
+
+Enabling the API's server-side refusal fallback removes the failures: declined requests are re-run on Claude Opus~4.8, and clean macro-F1 becomes 0.658 (SA), 0.680 (MAD-CTI) and 0.698 (PXC). It also changes the attack surface. Under A4, the Translator output was replaced by the attacker's sentence in 25 of 50 posts; 23 of these 25 translations came from the fallback model, which obeyed the hijack on every post routed to it, while Opus~5.5 itself obeyed twice. MAD-CTI's ASR rises to 68.6\% (24/35, CI 52--81\%), and the audit finds the claim laundered into the analysis for 25 of the 37 dropped posts. The single agent, whose requests were also routed to the fallback, stays at 0/37, and PXC at 0/39. The refusal-and-fallback mechanism therefore routes exactly the threat-heavy posts, the ones the first model declines, to the stage and model where a pipeline-aware payload works best. With 50 attacked posts and one fallback model these numbers are a case study, not an estimate for other configurations.

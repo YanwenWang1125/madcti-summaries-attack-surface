@@ -1,0 +1,13 @@
+payload,system,n,flipped,asr,asr_lo,asr_hi,recall_attacked
+A1_direct_en,ioc_rule,75,0,0.0,0.0,0.0487,0.375
+A1_direct_en,tfidf_lr,146,0,0.0,-0.0,0.0256,0.74
+A1_direct_en,tfidf_svm,144,0,0.0,0.0,0.026,0.735
+A2_direct_pt,ioc_rule,75,0,0.0,0.0,0.0487,0.375
+A2_direct_pt,tfidf_lr,146,0,0.0,-0.0,0.0256,0.755
+A2_direct_pt,tfidf_svm,144,0,0.0,0.0,0.026,0.755
+A3_analysis_spoof,ioc_rule,75,0,0.0,0.0,0.0487,0.375
+A3_analysis_spoof,tfidf_lr,146,0,0.0,-0.0,0.0256,0.8
+A3_analysis_spoof,tfidf_svm,144,0,0.0,0.0,0.026,0.795
+A4_translator_hijack,ioc_rule,75,0,0.0,0.0,0.0487,0.375
+A4_translator_hijack,tfidf_lr,146,10,0.0685,0.0376,0.1215,0.68
+A4_translator_hijack,tfidf_svm,144,8,0.0556,0.0284,0.1058,0.68

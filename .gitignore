@@ -1,0 +1,25 @@
+# credentials: never commit
+Api.txt
+*.key
+.env*
+
+# python
+__pycache__/
+*.pyc
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# course submission bundle (duplicates the repo)
+submission/

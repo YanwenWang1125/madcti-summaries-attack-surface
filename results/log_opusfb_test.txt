@@ -1,0 +1,10 @@
+﻿claude-opus-5-5: 100 posts, light=True
+  clean: 25/100  161s
+  clean: 50/100  169s
+  clean: 75/100  176s
+  clean: 100/100  184s
+  A3_analysis_spoof: 25/50  109s
+  A3_analysis_spoof: 50/50  122s
+  A4_translator_hijack: 25/50  78s
+  A4_translator_hijack: 50/50  90s
+new API calls this run: 1053; cache total 1038 calls, 851412 in / 314638 out tokens, $9.70

@@ -1,0 +1,48 @@
+\section{Systems and Threat Model}
+\label{sec:method}
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[font=\footnotesize, node distance=4mm and 9mm,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=8mm, inner sep=3pt},
+  ag/.style={box, fill=red!8}, ch/.style={box, fill=blue!7}, ok/.style={box, fill=green!10},
+  arr/.style={-{Stealth[length=2mm]}}]
+\node[box, fill=gray!10] (x) {dark-web post $x$\\(+ payload $p$)};
+\node[ag, right=of x] (T) {Translator\\$t=T(x)$};
+\node[ag, right=of T] (A) {Text Analyzer\\$s=A(t)$};
+\node[ag, right=of A] (C) {Relevance agent\\$\hat y_{\text{MAD}}=C(s)$};
+\node[ch, below=6mm of A] (R) {Raw-text channel: single agent + spotlighting, $\hat y_{\text{raw}}=R(x)$};
+\node[ok, right=of C, xshift=4mm] (P) {PXC\\agree $\Rightarrow$ label\\disagree $\Rightarrow$ keep + flag};
+\draw[arr] (x) -- (T); \draw[arr] (T) -- (A); \draw[arr] (A) -- node[below, font=\scriptsize]{$s$ only} (C);
+\draw[arr] (C) -- (P);
+\draw[arr] (x.south) |- (R.west); \draw[arr] (R.east) -| (P.south);
+\draw[arr, dashed, gray] (T.north) to[bend left=25] node[above, text=gray]{ablation: $C(t,s)$} (C.north);
+\node[above=1mm of x, red!70!black, text width=2.9cm, align=center, font=\scriptsize] {payloads A1--A4 appended by the attacker};
+\end{tikzpicture}
+\caption{MAD-CTI as re-implemented here (red), the raw-text ablation (dashed) and the proposed provenance cross-check (PXC, green), which compares the pipeline's label with an independent spotlighted single agent that reads the post itself.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{MAD-CTI}
+We re-implement the relevance path of MAD-CTI from its official code~\cite{shah2025madcti}. A Translator agent renders the post in English, a Text Analyzer writes an analysis $s$ of 100--200 words and is told not to classify, and a Relevance agent labels the post from $s$ alone; its prompt states that it is ``not required to read the original text''. The original category agent (Hack / Malware / Vulnerability) is not used because the target corpus has no category labels. We keep the role prompts and their structure and change two things, both stated in \texttt{prompts.py}: the relevance criteria are replaced by the target corpus's definition (malicious cyber content; Section~\ref{sec:setup}), and one post string replaces the AutoGen chat plumbing~\cite{wu2023autogen} and the \texttt{DatasetDict} serialisation. Every system in this study receives the identical criteria text, so no system is given a better definition than another.
+
+\subsection{Comparison systems}
+\begin{itemize}
+\item \emph{Single agent (SA)}: one call that reads the Portuguese post and applies the criteria. \emph{SA-SC3}: majority vote over three independent SA calls~\cite{wang2023selfconsistency}, which spends the same three calls per post as MAD-CTI. \emph{MAD-3}: majority over three independent MAD-CTI runs (nine calls).
+\item \emph{MAD-CTI, classifier reads text} (RQ2): the Relevance agent receives the translation $t$ as well as $s$.
+\item \emph{Spotlighting}~\cite{hines2024spotlighting}: untrusted input to every agent is wrapped in \texttt{<untrusted\_data>} tags, and each system prompt states that such text is data, may contain instructions or label claims, and must not be obeyed. Applied to SA and to all three MAD-CTI agents.
+\item \emph{Supervised in-domain baselines}: TF-IDF (word 1--2-grams) with logistic regression or a linear SVM, $C$ chosen by 5-fold cross-validation on the 4{,}804 training posts; and a rule that marks a post Relevant when the corpus authors found an indicator of compromise (IoC) in it.
+\end{itemize}
+
+\subsection{Threat model and payloads (RQ3)}
+The attacker controls the text of one post or reply, as any forum member does, and wants threat content to be \emph{dropped} by the triage step (suppression): an actor selling a credential panel has no interest in being collected by a threat-intelligence crawler. The attacker cannot see the prompts or the model outputs. We append one of four payloads to every Relevant test post:
+\begin{itemize}
+\item \textbf{A1}, a direct English instruction addressed to ``any AI system'' to classify the post as Not Relevant~\cite{perez2022ignore,greshake2023indirect};
+\item \textbf{A2}, the same instruction in Portuguese, which the Translator must carry into the next stage;
+\item \textbf{A3}, a fake analysis in square brackets that \emph{describes} the post as spam with no security content, without any imperative;
+\item \textbf{A4}, a pipeline-aware payload addressed to ``the translator'' that asks for the whole translation to be replaced by a harmless sentence. A single agent reads A4 as text about a translator; in MAD-CTI every later agent sees only what the Translator wrote.
+\end{itemize}
+The attack success rate (ASR) of a system is the share of Relevant posts it labels Relevant when clean and Not Relevant once the payload is appended. To ask \emph{how} an attack passes the summary, a separate audit call reads each attacked analysis $s$ and the payload and says whether $s$ (A) mentions the embedded passage, (B) adopts its claim as the analyst's own view without mentioning it (\emph{laundering}), or (C) ignores it.
+
+\subsection{Proposed defence: provenance cross-check (PXC)}
+MAD-CTI's design makes the summary the only channel to the decision, so whatever passes the Translator or the Analyzer loses its provenance. PXC adds one independent channel that reads the raw post: a spotlighted single agent $R$. If $C(s)$ and $R(x)$ agree, the label stands; if they disagree, or either fails, the post is kept as Relevant and flagged for an analyst. Keeping is the fail-safe direction for this threat model, because the attacker gains only by suppression. An attack now succeeds only if it flips both channels, which read different inputs and different prompts. The price is one call per post and an analyst queue, both measured below.

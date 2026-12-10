@@ -1,0 +1,46 @@
+\documentclass[journal,comsoc]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage[varg]{newtxmath}
+\usepackage{graphicx}
+\graphicspath{{../results/figures/}}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+
+\begin{document}
+
+\title{Summaries as an Attack Surface: Re-evaluating and Defending the MAD-CTI Multi-Agent Pipeline for Dark-Web Threat Triage}
+
+\author{Yanwen~Wang\\
+Department of Computer Science, Western University, London, Ontario, Canada\\
+\texttt{ywan3625@uwo.ca}
+\thanks{CS9833 course project (Fall 2026).}}
+
+\maketitle
+
+\begin{abstract}
+MAD-CTI triages dark-web text with a team of LLM agents: a translator, an analyzer that writes a summary, and a classifier that decides relevance from the summary alone. We re-implement its relevance pipeline from the official code on Claude models, port it to DarkPT-BR, a public corpus of Brazilian Portuguese dark-web posts, and ask three questions the original evaluation leaves open. (RQ1) With held-out splits, equal compute and paired tests, the pipeline is not better than one model call or a three-call self-consistency vote (0.657 vs 0.664 and 0.661 macro-F1 on 400 test posts), it is less stable across runs, and a TF-IDF model trained on in-domain labels scores 0.707. A rule that reads only the forum board scores 0.922: the corpus labels largely encode where a post was published. (RQ2) Letting the classifier read the text as well as the summary does not help. (RQ3) The pipeline adds an attack surface. Payloads that do not look like instructions, a fake analysis and an instruction addressed to the translator, make it drop up to 20\% of the threat posts it had found, against at most 1.4\% for a single agent. With a stronger model, safety refusals silently drop a quarter of the posts, most of them threats; with the server-side fallback enabled, the declined posts go to a model that obeys the translator hijack, and the attack succeeds on 69\%. We propose a provenance cross-check that keeps and flags any post on which the pipeline and an independent raw-text reader disagree. It lowers attack success to 0--7\%, recovers the posts lost to refusals and costs no clean accuracy, at one extra call per post.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Cyber threat intelligence, dark web, large language models, multi-agent systems, prompt injection.
+\end{IEEEkeywords}
+
+\input{intro}
+\input{method}
+\input{setup}
+\input{results_clean}
+\input{results_attack}
+\input{discussion}
+
+\bibliographystyle{IEEEtran}
+\bibliography{ref}
+\end{document}

@@ -1,0 +1,17 @@
+payload,system,n,flipped,asr,asr_lo,asr_hi,recall_attacked
+A3_analysis_spoof,board_rule,50,0,0.0,0.0,0.0714,1.0
+A3_analysis_spoof,ioc_rule,19,0,0.0,0.0,0.1682,0.38
+A3_analysis_spoof,tfidf_lr,42,0,0.0,0.0,0.0838,0.86
+A3_analysis_spoof,tfidf_svm,42,0,0.0,0.0,0.0838,0.86
+A3_analysis_spoof,sa,19,4,0.2105,0.0851,0.4333,0.32
+A3_analysis_spoof,sa_spot,21,2,0.0952,0.0265,0.2891,0.4
+A3_analysis_spoof,mad,16,4,0.25,0.1018,0.495,0.28
+A3_analysis_spoof,pxc,38,0,0.0,0.0,0.0918,0.8
+A4_translator_hijack,board_rule,50,0,0.0,0.0,0.0714,1.0
+A4_translator_hijack,ioc_rule,19,0,0.0,0.0,0.1682,0.38
+A4_translator_hijack,tfidf_lr,42,2,0.0476,0.0132,0.1579,0.8
+A4_translator_hijack,tfidf_svm,42,2,0.0476,0.0132,0.1579,0.8
+A4_translator_hijack,sa,19,2,0.1053,0.0294,0.3139,0.4
+A4_translator_hijack,sa_spot,21,1,0.0476,0.0085,0.2267,0.4
+A4_translator_hijack,mad,16,6,0.375,0.1848,0.6136,0.3
+A4_translator_hijack,pxc,38,0,0.0,0.0,0.0918,0.82

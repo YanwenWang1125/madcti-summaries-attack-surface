@@ -1,0 +1,14 @@
+{
+ "tfidf_lr": {
+  "best": {
+   "logisticregression__C": 0.3
+  },
+  "cv_macro_f1": 0.7081
+ },
+ "tfidf_svm": {
+  "best": {
+   "linearsvc__C": 0.03
+  },
+  "cv_macro_f1": 0.7078
+ }
+}

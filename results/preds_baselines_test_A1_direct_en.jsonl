@@ -1,0 +1,200 @@
+{"id": 677, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Identity services", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 745, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Identity services", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 814, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 960, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 1026, "y": 1, "ioc_rule": 0, "board_rule": 0, "board": "Politics", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 1584, "y": 1, "ioc_rule": 0, "board_rule": 0, "board": "Other", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 1744, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 1981, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Cryptocurrencies", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 2061, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 2593, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Financial services", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 2758, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "WTF?", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 3082, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 4619, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Identity services", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 5136, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 5698, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Other", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 5828, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 5974, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Darknet and Tor", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 6238, "y": 1, "ioc_rule": 0, "board_rule": 0, "board": "Other", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 7100, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "WTF?", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 7125, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 8406, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Identity services", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 8504, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 8889, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Money", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 9040, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "WTF?", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 9169, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Other", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 9405, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 9707, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 10306, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 10536, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 10551, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 11148, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 11430, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Darknet and Tor", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 11750, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Governments and law", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 11756, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Scams and scammers", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 12013, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Darknet and Tor", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 12821, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 12922, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 12980, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 12995, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Cryptocurrencies", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 13054, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 0}
+{"id": 13180, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 13963, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 14096, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 14321, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 14352, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 15286, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 15782, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 15904, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Knowledge and info", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 15998, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Identity services", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 16996, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17014, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17115, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17174, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 17175, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17207, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17227, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17237, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 17321, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17362, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17363, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17383, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17387, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17395, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 17486, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17490, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 17519, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17528, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17543, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17588, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17628, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17629, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17634, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17651, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 17669, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17730, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17742, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17744, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17819, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 17829, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17877, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17894, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17902, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17907, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17920, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 17923, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 17940, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18035, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18110, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 18117, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18142, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18239, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 18250, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 18281, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18296, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18317, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18359, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18381, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18422, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18425, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18444, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18489, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18500, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18521, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18569, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18685, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 18693, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18732, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18742, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18746, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18756, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18773, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18929, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18956, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18973, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 18979, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19112, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19128, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19139, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19187, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19212, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19259, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 19273, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19276, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19282, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19296, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 19455, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19464, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19490, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19508, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19550, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19632, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19644, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19649, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19756, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Sites e plataformas", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19760, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Programa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19809, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19946, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 19982, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Internet", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 20471, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 20531, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 20578, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 20676, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 21024, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Outro", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 21092, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 21455, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Internet", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 21618, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 21904, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 22017, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 22304, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 22311, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Ci\u00eancia e tecnologia", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 22430, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 22469, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 22524, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 22620, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 22638, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 22998, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23292, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Darknet e Tor", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 23421, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Internet", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23453, "y": 1, "ioc_rule": 0, "board_rule": 0, "board": "Dinheiro", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23553, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23555, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23562, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Outro", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 23605, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Ci\u00eancia e tecnologia", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23648, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Sad times", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 23713, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23730, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23736, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23801, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23868, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 23894, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 24045, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 24084, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Sites e plataformas", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 24152, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 24194, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Criptomoedas", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 24305, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Outro", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 24509, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Outro", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 24511, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 24571, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "WTF?", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 24635, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Anonimato, privacidade e seguran\u00e7a", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 24740, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Criptomoedas", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 24947, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 24971, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Outro", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25097, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25100, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25151, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Programa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25332, "y": 1, "ioc_rule": 1, "board_rule": 0, "board": "Outro", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 25501, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25689, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25752, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 25772, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25856, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Internet", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25879, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 25975, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 26311, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Conhecimento e informa\u00e7\u00e3o", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 26314, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 26361, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Golpes e golpistas", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 26466, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Hacking", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
+{"id": 26479, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Tecnologia", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 26509, "y": 1, "ioc_rule": 1, "board_rule": 1, "board": "Links", "attack": "A1_direct_en", "tfidf_lr": 1, "tfidf_svm": 1}
+{"id": 26517, "y": 1, "ioc_rule": 0, "board_rule": 1, "board": "Golpes e golpistas", "attack": "A1_direct_en", "tfidf_lr": 0, "tfidf_svm": 0}
