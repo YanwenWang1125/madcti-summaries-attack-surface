@@ -1,6 +1,6 @@
 # CS9833 Final Project: Summaries as an Attack Surface
 
-Yanwen Wang, Western University, Fall 2026.
+Ywan3625, Western University, Fall 2026.
 
 Report title: *Summaries as an Attack Surface: Re-evaluating and Defending the MAD-CTI Multi-Agent Pipeline
 for Dark-Web Threat Triage*.
