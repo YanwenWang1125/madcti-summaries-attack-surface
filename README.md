@@ -98,7 +98,7 @@ does this for you.
 
 There are three levels. Each one goes further back towards the raw data.
 
-### Level 1: rebuild every number, table and figure from the cache (offline, about one minute)
+### Level 1: rebuild every number, table and figure from the cache (offline, about three minutes)
 
 Run these from `code/`:
 
